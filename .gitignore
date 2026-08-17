@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+
+# Local-only interview/decision log
+/docs/DECISIONS.md
+
+# Project data: raw/processed datasets stay local
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# Trained model artifacts stay local by default
+/models/*
+!/models/.gitkeep
+
+# Frontend
+/frontend/node_modules/
+/frontend/dist/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
