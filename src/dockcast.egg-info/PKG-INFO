@@ -4,6 +4,7 @@ Version: 0.1.0
 Summary: Near-term Bluebikes station availability forecasting for Boston
 Requires-Python: >=3.11
 Description-Content-Type: text/markdown
+Requires-Dist: pandas<3.0,>=2.2
 Provides-Extra: dev
 Requires-Dist: pytest<10.0,>=8.0; extra == "dev"
 Requires-Dist: ruff<1.0,>=0.6; extra == "dev"
